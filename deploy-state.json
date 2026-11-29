@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T05:47:00-06:00",
+  "generatedAt": "2026-11-29T14:14:17-06:00",
   "serverVersion": "v111",
   "deployed": [
     {
@@ -116,6 +116,24 @@
       "size": 18723,
       "mtime": "2026-11-28T00:13:24.186Z",
       "sha256": "3f8aa9dd0a45c0070f996dbf68849e4afbfb361d7d0b9fa6aed5d5c3b0309f51",
+      "matchedBackup": null,
+      "version": null
+    },
+    {
+      "file": "sk-calculator.html",
+      "name": "sk-calculator",
+      "size": 13811,
+      "mtime": "2026-11-28T21:26:33.094Z",
+      "sha256": "5799c1f311f2fc6a20348caaf1cf1d578212d364ad951081a9e8d5531158958d",
+      "matchedBackup": null,
+      "version": null
+    },
+    {
+      "file": "sk-calendar.html",
+      "name": "sk-calendar",
+      "size": 7689,
+      "mtime": "2026-11-28T21:26:29.474Z",
+      "sha256": "5fc1c3626113dc52c61230f3f776f8884ac552de849cbe43eedf451584b8c7d3",
       "matchedBackup": null,
       "version": null
     },
