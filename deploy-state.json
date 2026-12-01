@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T13:15:28-06:00",
-  "serverVersion": "v111",
+  "generatedAt": "2026-11-30T18:21:16-06:00",
+  "serverVersion": "v112",
   "deployed": [
     {
       "file": "actions.html",
@@ -206,7 +206,7 @@
     "size": 416462,
     "mtime": "2026-11-30T19:09:20.634Z",
     "sha256": "af47720530af5e85b41432823b1cee6ff683e3ceaecd0b074de3a0465e4ec9fe",
-    "serverVersion": "v111",
+    "serverVersion": "v112",
     "matchedBackup": "rpserver.v112.js",
     "version": "v112"
   },
