@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:49:36-06:00",
+  "generatedAt": "2026-12-01T10:57:31-06:00",
   "serverVersion": "v113",
   "deployed": [
     {
@@ -213,11 +213,6 @@
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
   "backups": [
-    {
-      "file": "build_balances_holdings.py",
-      "size": 6653,
-      "sha256": "5aa9960b6f11b52495ee053e18d0b37e0a3fc7379449dc49f6f0ec22d1e5f4f8"
-    },
     {
       "file": "index.v33.html",
       "size": 69748,
