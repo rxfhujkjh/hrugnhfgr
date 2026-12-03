@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:35:35-06:00",
+  "generatedAt": "2026-12-03T11:19:40-06:00",
   "serverVersion": "v113",
   "deployed": [
     {
@@ -140,11 +140,11 @@
     {
       "file": "sk-calendar.html",
       "name": "sk-calendar",
-      "size": 29586,
-      "mtime": "2026-12-01T17:19:54.488Z",
-      "sha256": "912978701a9b3f5ef5007aa4f3ef1104b5dfff5c7fde9b73daed962bd4fa96e7",
-      "matchedBackup": "sk-calendar.v2.html",
-      "version": "v2"
+      "size": 31562,
+      "mtime": "2026-12-03T17:10:57.370Z",
+      "sha256": "05295b08ffcee7525560429d3cacd9dad9fe3a33c0c40b58df5b3e5a5a3e88ce",
+      "matchedBackup": "sk-calendar.v3.html",
+      "version": "v3"
     },
     {
       "file": "sk-converter.html",
@@ -276,6 +276,11 @@
       "file": "sk-calendar.v2.html",
       "size": 29586,
       "sha256": "912978701a9b3f5ef5007aa4f3ef1104b5dfff5c7fde9b73daed962bd4fa96e7"
+    },
+    {
+      "file": "sk-calendar.v3.html",
+      "size": 31562,
+      "sha256": "05295b08ffcee7525560429d3cacd9dad9fe3a33c0c40b58df5b3e5a5a3e88ce"
     }
   ]
 }
