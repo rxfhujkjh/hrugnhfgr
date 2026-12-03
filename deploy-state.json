@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:57:31-06:00",
+  "generatedAt": "2026-12-03T09:35:35-06:00",
   "serverVersion": "v113",
   "deployed": [
     {
@@ -50,11 +50,11 @@
     {
       "file": "index.html",
       "name": "index",
-      "size": 80589,
-      "mtime": "2026-11-27T23:31:14.434Z",
-      "sha256": "396ad823de85e29d18f1df0787b86262755087fe5f4fce70b59fbc937baf2989",
-      "matchedBackup": "index.v35.html",
-      "version": "v35"
+      "size": 84421,
+      "mtime": "2026-12-03T15:09:48.702Z",
+      "sha256": "a280e1c1fd51becb0e1b573116d30f99c013df98d55c9e1dedaa933cc41cbdc4",
+      "matchedBackup": "index.v36.html",
+      "version": "v36"
     },
     {
       "file": "player.html",
@@ -62,6 +62,15 @@
       "size": 166760,
       "mtime": "2026-11-16T15:05:44.000Z",
       "sha256": "87059448f41fb4be41932787fe50fd0b8f8e30272acd79eab16af18679cff502",
+      "matchedBackup": null,
+      "version": null
+    },
+    {
+      "file": "portfolio-budget-demo.html",
+      "name": "portfolio-budget-demo",
+      "size": 33606,
+      "mtime": "2026-12-02T19:51:42.055Z",
+      "sha256": "db93aa0d86112659a346e1cfe92eed2bf7665dd1dcc610a49ba3ae8de747ee33",
       "matchedBackup": null,
       "version": null
     },
@@ -131,11 +140,11 @@
     {
       "file": "sk-calendar.html",
       "name": "sk-calendar",
-      "size": 7689,
-      "mtime": "2026-11-28T21:26:29.474Z",
-      "sha256": "5fc1c3626113dc52c61230f3f776f8884ac552de849cbe43eedf451584b8c7d3",
-      "matchedBackup": null,
-      "version": null
+      "size": 29586,
+      "mtime": "2026-12-01T17:19:54.488Z",
+      "sha256": "912978701a9b3f5ef5007aa4f3ef1104b5dfff5c7fde9b73daed962bd4fa96e7",
+      "matchedBackup": "sk-calendar.v2.html",
+      "version": "v2"
     },
     {
       "file": "sk-converter.html",
@@ -203,12 +212,12 @@
   ],
   "serverFile": {
     "file": "rpserver.js",
-    "size": 417402,
-    "mtime": "2026-12-01T14:34:53.520Z",
-    "sha256": "26af4fd7c2d7ef245f58b393ca567f7f16c4c43427ae61f0d2c7224c1f064bda",
+    "size": 417907,
+    "mtime": "2026-12-01T17:20:02.784Z",
+    "sha256": "1544e63f05274ba6e7724756874b0be1a1b2bb669c7f44f6cd1fe765d0f64682",
     "serverVersion": "v113",
-    "matchedBackup": "rpserver.v113.js",
-    "version": "v113"
+    "matchedBackup": "rpserver.v114.js",
+    "version": "v114"
   },
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
@@ -227,6 +236,11 @@
       "file": "index.v35.html",
       "size": 80589,
       "sha256": "396ad823de85e29d18f1df0787b86262755087fe5f4fce70b59fbc937baf2989"
+    },
+    {
+      "file": "index.v36.html",
+      "size": 84421,
+      "sha256": "a280e1c1fd51becb0e1b573116d30f99c013df98d55c9e1dedaa933cc41cbdc4"
     },
     {
       "file": "portfolio.v13.21.html",
@@ -252,6 +266,16 @@
       "file": "rpserver.v113.js",
       "size": 417402,
       "sha256": "26af4fd7c2d7ef245f58b393ca567f7f16c4c43427ae61f0d2c7224c1f064bda"
+    },
+    {
+      "file": "rpserver.v114.js",
+      "size": 417907,
+      "sha256": "1544e63f05274ba6e7724756874b0be1a1b2bb669c7f44f6cd1fe765d0f64682"
+    },
+    {
+      "file": "sk-calendar.v2.html",
+      "size": 29586,
+      "sha256": "912978701a9b3f5ef5007aa4f3ef1104b5dfff5c7fde9b73daed962bd4fa96e7"
     }
   ]
 }
