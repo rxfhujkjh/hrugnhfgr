@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:39:11-06:00",
+  "generatedAt": "2026-12-04T14:29:11-06:00",
   "serverVersion": "v115",
   "deployed": [
     {
@@ -311,6 +311,16 @@
       "file": "video-transcriber.v106.html",
       "size": 186518,
       "sha256": "7ada50b346ca821bca647dea65b7cd7ec7606b7eb7ee76139c00e6e167de733f"
+    },
+    {
+      "file": "watch.html",
+      "size": 2989,
+      "sha256": "561b4620c689933d3779581b16f21db6fa486603a663025c77ed3823c6ec8abf"
+    },
+    {
+      "file": "watch.v1.html",
+      "size": 2989,
+      "sha256": "561b4620c689933d3779581b16f21db6fa486603a663025c77ed3823c6ec8abf"
     }
   ]
 }
