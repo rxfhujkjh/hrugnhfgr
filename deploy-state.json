@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:19:40-06:00",
-  "serverVersion": "v113",
+  "generatedAt": "2026-12-04T04:09:17-06:00",
+  "serverVersion": "v115",
   "deployed": [
     {
       "file": "actions.html",
@@ -77,11 +77,11 @@
     {
       "file": "portfolio.html",
       "name": "portfolio",
-      "size": 1452140,
-      "mtime": "2026-12-01T14:34:46.960Z",
-      "sha256": "d3da36397898b41a6c6a118f6a166cdfb8ed6327df79576d101d7b055e9a104b",
-      "matchedBackup": "portfolio.v13.23.html",
-      "version": "v13.23"
+      "size": 1463869,
+      "mtime": "2026-12-03T23:25:04.134Z",
+      "sha256": "43fc876f337c0e5e657edb39131ed9ec7f74e85e50ce1a2f3483f3ac1fc2e22a",
+      "matchedBackup": "portfolio.v13.24.html",
+      "version": "v13.24"
     },
     {
       "file": "rebalancer_mockup.html",
@@ -194,11 +194,11 @@
     {
       "file": "video-transcriber.html",
       "name": "video-transcriber",
-      "size": 183222,
-      "mtime": "2026-11-13T11:29:54.000Z",
-      "sha256": "dd22f7595b52a834c3ac13f5ca577f2c8d9da1da905daa8f54cd9033872cd88c",
-      "matchedBackup": null,
-      "version": null
+      "size": 186518,
+      "mtime": "2026-12-04T00:03:15.518Z",
+      "sha256": "7ada50b346ca821bca647dea65b7cd7ec7606b7eb7ee76139c00e6e167de733f",
+      "matchedBackup": "video-transcriber.v106.html",
+      "version": "v106"
     },
     {
       "file": "walker.html",
@@ -212,12 +212,12 @@
   ],
   "serverFile": {
     "file": "rpserver.js",
-    "size": 417907,
-    "mtime": "2026-12-01T17:20:02.784Z",
-    "sha256": "1544e63f05274ba6e7724756874b0be1a1b2bb669c7f44f6cd1fe765d0f64682",
-    "serverVersion": "v113",
-    "matchedBackup": "rpserver.v114.js",
-    "version": "v114"
+    "size": 418450,
+    "mtime": "2026-12-03T23:25:12.350Z",
+    "sha256": "7c98657eec8932cd6c675b668a42e01de44f1c4b1d8a556aea550ef25acf41f4",
+    "serverVersion": "v115",
+    "matchedBackup": "rpserver.v115.js",
+    "version": "v115"
   },
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
@@ -258,6 +258,11 @@
       "sha256": "d3da36397898b41a6c6a118f6a166cdfb8ed6327df79576d101d7b055e9a104b"
     },
     {
+      "file": "portfolio.v13.24.html",
+      "size": 1463869,
+      "sha256": "43fc876f337c0e5e657edb39131ed9ec7f74e85e50ce1a2f3483f3ac1fc2e22a"
+    },
+    {
       "file": "rpserver.v112.js",
       "size": 416462,
       "sha256": "af47720530af5e85b41432823b1cee6ff683e3ceaecd0b074de3a0465e4ec9fe"
@@ -273,6 +278,11 @@
       "sha256": "1544e63f05274ba6e7724756874b0be1a1b2bb669c7f44f6cd1fe765d0f64682"
     },
     {
+      "file": "rpserver.v115.js",
+      "size": 418450,
+      "sha256": "7c98657eec8932cd6c675b668a42e01de44f1c4b1d8a556aea550ef25acf41f4"
+    },
+    {
       "file": "sk-calendar.v2.html",
       "size": 29586,
       "sha256": "912978701a9b3f5ef5007aa4f3ef1104b5dfff5c7fde9b73daed962bd4fa96e7"
@@ -281,6 +291,11 @@
       "file": "sk-calendar.v3.html",
       "size": 31562,
       "sha256": "05295b08ffcee7525560429d3cacd9dad9fe3a33c0c40b58df5b3e5a5a3e88ce"
+    },
+    {
+      "file": "video-transcriber.v106.html",
+      "size": 186518,
+      "sha256": "7ada50b346ca821bca647dea65b7cd7ec7606b7eb7ee76139c00e6e167de733f"
     }
   ]
 }
