@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:09:17-06:00",
+  "generatedAt": "2026-12-04T12:19:12-06:00",
   "serverVersion": "v115",
   "deployed": [
     {
@@ -77,11 +77,11 @@
     {
       "file": "portfolio.html",
       "name": "portfolio",
-      "size": 1463869,
-      "mtime": "2026-12-03T23:25:04.134Z",
-      "sha256": "43fc876f337c0e5e657edb39131ed9ec7f74e85e50ce1a2f3483f3ac1fc2e22a",
-      "matchedBackup": "portfolio.v13.24.html",
-      "version": "v13.24"
+      "size": 1524729,
+      "mtime": "2026-12-04T18:11:54.583Z",
+      "sha256": "3d8e150140e00b17cc78b95ec9f16e87844fa71585b65962546792db81bb13b0",
+      "matchedBackup": "portfolio.v13.25.html",
+      "version": "v13.25"
     },
     {
       "file": "rebalancer_mockup.html",
@@ -212,12 +212,12 @@
   ],
   "serverFile": {
     "file": "rpserver.js",
-    "size": 418450,
-    "mtime": "2026-12-03T23:25:12.350Z",
-    "sha256": "7c98657eec8932cd6c675b668a42e01de44f1c4b1d8a556aea550ef25acf41f4",
+    "size": 418976,
+    "mtime": "2026-12-04T18:12:08.899Z",
+    "sha256": "28dc80f2ccc3932fc4b18e0fe28c713b47bbf3773d4610b55f1fee9beeeb91bd",
     "serverVersion": "v115",
-    "matchedBackup": "rpserver.v115.js",
-    "version": "v115"
+    "matchedBackup": "rpserver.v116.js",
+    "version": "v116"
   },
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
@@ -263,6 +263,11 @@
       "sha256": "43fc876f337c0e5e657edb39131ed9ec7f74e85e50ce1a2f3483f3ac1fc2e22a"
     },
     {
+      "file": "portfolio.v13.25.html",
+      "size": 1524729,
+      "sha256": "3d8e150140e00b17cc78b95ec9f16e87844fa71585b65962546792db81bb13b0"
+    },
+    {
       "file": "rpserver.v112.js",
       "size": 416462,
       "sha256": "af47720530af5e85b41432823b1cee6ff683e3ceaecd0b074de3a0465e4ec9fe"
@@ -281,6 +286,11 @@
       "file": "rpserver.v115.js",
       "size": 418450,
       "sha256": "7c98657eec8932cd6c675b668a42e01de44f1c4b1d8a556aea550ef25acf41f4"
+    },
+    {
+      "file": "rpserver.v116.js",
+      "size": 418976,
+      "sha256": "28dc80f2ccc3932fc4b18e0fe28c713b47bbf3773d4610b55f1fee9beeeb91bd"
     },
     {
       "file": "sk-calendar.v2.html",
