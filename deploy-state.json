@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:29:11-06:00",
+  "generatedAt": "2026-12-05T04:09:31-06:00",
   "serverVersion": "v115",
   "deployed": [
     {
@@ -77,11 +77,11 @@
     {
       "file": "portfolio.html",
       "name": "portfolio",
-      "size": 1530902,
-      "mtime": "2026-12-04T19:35:13.591Z",
-      "sha256": "8b3a178a8e29048bbc0441b7a41d29fe358855b52ef9361ef7d3605bfd10a30d",
-      "matchedBackup": "portfolio.v13.26.html",
-      "version": "v13.26"
+      "size": 1543054,
+      "mtime": "2026-12-05T00:48:56.227Z",
+      "sha256": "1fbf22dc7646d17a90773fa0180c4dc3b1d70093c831423abea0ed5d71984915",
+      "matchedBackup": "portfolio.v13.29.html",
+      "version": "v13.29"
     },
     {
       "file": "rebalancer_mockup.html",
@@ -208,6 +208,15 @@
       "sha256": "8ef4fc52dc668fa8ebd5bafd6cef4498a4a5659495f014d3b3ac8e2b4d46c808",
       "matchedBackup": null,
       "version": null
+    },
+    {
+      "file": "watch.html",
+      "name": "watch",
+      "size": 27438,
+      "mtime": "2026-12-05T00:48:04.491Z",
+      "sha256": "ce12043a62259a01e232215d0c18fe8c410b504364384791edb57c9d4282d8c0",
+      "matchedBackup": "watch.v2.html",
+      "version": "v2"
     }
   ],
   "serverFile": {
@@ -273,6 +282,21 @@
       "sha256": "8b3a178a8e29048bbc0441b7a41d29fe358855b52ef9361ef7d3605bfd10a30d"
     },
     {
+      "file": "portfolio.v13.27.html",
+      "size": 1531754,
+      "sha256": "fed26b5039f8451a687c8567c23b6e7eab6bc0bf01a32859b3436f995c2e7c1a"
+    },
+    {
+      "file": "portfolio.v13.28.html",
+      "size": 1540498,
+      "sha256": "67f9a4a37ffdd03f70c400240e5c740e7f6edcee88fc424f3976e9afd45e7365"
+    },
+    {
+      "file": "portfolio.v13.29.html",
+      "size": 1543054,
+      "sha256": "1fbf22dc7646d17a90773fa0180c4dc3b1d70093c831423abea0ed5d71984915"
+    },
+    {
       "file": "rpserver.v112.js",
       "size": 416462,
       "sha256": "af47720530af5e85b41432823b1cee6ff683e3ceaecd0b074de3a0465e4ec9fe"
@@ -313,14 +337,14 @@
       "sha256": "7ada50b346ca821bca647dea65b7cd7ec7606b7eb7ee76139c00e6e167de733f"
     },
     {
-      "file": "watch.html",
+      "file": "watch.v1.html",
       "size": 2989,
       "sha256": "561b4620c689933d3779581b16f21db6fa486603a663025c77ed3823c6ec8abf"
     },
     {
-      "file": "watch.v1.html",
-      "size": 2989,
-      "sha256": "561b4620c689933d3779581b16f21db6fa486603a663025c77ed3823c6ec8abf"
+      "file": "watch.v2.html",
+      "size": 27438,
+      "sha256": "ce12043a62259a01e232215d0c18fe8c410b504364384791edb57c9d4282d8c0"
     }
   ]
 }
