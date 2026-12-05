@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T15:09:19-06:00",
-  "serverVersion": "v115",
+  "generatedAt": "2026-12-05T17:37:06-06:00",
+  "serverVersion": "v117",
   "deployed": [
     {
       "file": "actions.html",
@@ -77,11 +77,11 @@
     {
       "file": "portfolio.html",
       "name": "portfolio",
-      "size": 1565268,
-      "mtime": "2026-12-05T21:03:56.738Z",
-      "sha256": "11654c1e64622ac98881d63af70df00577ac8bddbf411edb3647e50a941f7d91",
-      "matchedBackup": "portfolio.v13.31.html",
-      "version": "v13.31"
+      "size": 1581024,
+      "mtime": "2026-12-05T23:20:35.642Z",
+      "sha256": "031c38dd42556e46e4ea512d240c2447f3c8894e94732d794fa7d1e347950305",
+      "matchedBackup": "portfolio.v13.33.html",
+      "version": "v13.33"
     },
     {
       "file": "rebalancer_mockup.html",
@@ -221,12 +221,12 @@
   ],
   "serverFile": {
     "file": "rpserver.js",
-    "size": 418976,
-    "mtime": "2026-12-04T18:12:08.899Z",
-    "sha256": "28dc80f2ccc3932fc4b18e0fe28c713b47bbf3773d4610b55f1fee9beeeb91bd",
-    "serverVersion": "v115",
-    "matchedBackup": "rpserver.v116.js",
-    "version": "v116"
+    "size": 419786,
+    "mtime": "2026-12-05T23:19:55.078Z",
+    "sha256": "70ce560ea21b35e068dbd6bc91e8db96215c8d0cdfdbb85921c8f93f15bb8de0",
+    "serverVersion": "v117",
+    "matchedBackup": "rpserver.v117.js",
+    "version": "v117"
   },
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
@@ -307,6 +307,16 @@
       "sha256": "11654c1e64622ac98881d63af70df00577ac8bddbf411edb3647e50a941f7d91"
     },
     {
+      "file": "portfolio.v13.32.html",
+      "size": 1568706,
+      "sha256": "e4df2b9e6ae79f3a96d00aafc00eefb78613e4a98cbd7118d1ed0627a4d67be3"
+    },
+    {
+      "file": "portfolio.v13.33.html",
+      "size": 1581024,
+      "sha256": "031c38dd42556e46e4ea512d240c2447f3c8894e94732d794fa7d1e347950305"
+    },
+    {
       "file": "rpserver.v112.js",
       "size": 416462,
       "sha256": "af47720530af5e85b41432823b1cee6ff683e3ceaecd0b074de3a0465e4ec9fe"
@@ -330,6 +340,11 @@
       "file": "rpserver.v116.js",
       "size": 418976,
       "sha256": "28dc80f2ccc3932fc4b18e0fe28c713b47bbf3773d4610b55f1fee9beeeb91bd"
+    },
+    {
+      "file": "rpserver.v117.js",
+      "size": 419786,
+      "sha256": "70ce560ea21b35e068dbd6bc91e8db96215c8d0cdfdbb85921c8f93f15bb8de0"
     },
     {
       "file": "sk-calendar.v2.html",
