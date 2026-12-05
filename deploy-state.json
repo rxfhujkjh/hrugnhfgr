@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:09:31-06:00",
+  "generatedAt": "2026-12-05T12:39:16-06:00",
   "serverVersion": "v115",
   "deployed": [
     {
@@ -77,11 +77,11 @@
     {
       "file": "portfolio.html",
       "name": "portfolio",
-      "size": 1543054,
-      "mtime": "2026-12-05T00:48:56.227Z",
-      "sha256": "1fbf22dc7646d17a90773fa0180c4dc3b1d70093c831423abea0ed5d71984915",
-      "matchedBackup": "portfolio.v13.29.html",
-      "version": "v13.29"
+      "size": 1557369,
+      "mtime": "2026-12-05T18:29:09.859Z",
+      "sha256": "a23b30a3cd61d62da34fe750ebad343d3bd3a7406941be0f620edbe4d8b6765d",
+      "matchedBackup": "portfolio.v13.30.html",
+      "version": "v13.30"
     },
     {
       "file": "rebalancer_mockup.html",
@@ -295,6 +295,11 @@
       "file": "portfolio.v13.29.html",
       "size": 1543054,
       "sha256": "1fbf22dc7646d17a90773fa0180c4dc3b1d70093c831423abea0ed5d71984915"
+    },
+    {
+      "file": "portfolio.v13.30.html",
+      "size": 1557369,
+      "sha256": "a23b30a3cd61d62da34fe750ebad343d3bd3a7406941be0f620edbe4d8b6765d"
     },
     {
       "file": "rpserver.v112.js",
