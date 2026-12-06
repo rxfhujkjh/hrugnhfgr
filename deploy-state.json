@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:47:04-06:00",
+  "generatedAt": "2026-12-06T14:07:06-06:00",
   "serverVersion": "v117",
   "deployed": [
     {
@@ -185,11 +185,11 @@
     {
       "file": "taxestimator.html",
       "name": "taxestimator",
-      "size": 40717,
-      "mtime": "2026-12-06T15:43:56.097Z",
-      "sha256": "5b3ed77025371e637f92440516f7c73bfe2830deba224862eb4af7be7dbd057f",
-      "matchedBackup": "taxestimator.v36.html",
-      "version": "v36"
+      "size": 42498,
+      "mtime": "2026-12-06T17:05:37.853Z",
+      "sha256": "d7f1d4cd79dfce01e9c25e230c564be4d17c2464895f7a5d0adf78cc8077f384",
+      "matchedBackup": "taxestimator.html",
+      "version": null
     },
     {
       "file": "tools.html",
@@ -376,6 +376,11 @@
       "sha256": "e50f010ab7b3b8927398f39d006988b3c2bcdfc138e551f5d063ac0f5c1fe370"
     },
     {
+      "file": "taxestimator.html",
+      "size": 42498,
+      "sha256": "d7f1d4cd79dfce01e9c25e230c564be4d17c2464895f7a5d0adf78cc8077f384"
+    },
+    {
       "file": "taxestimator.v33.html",
       "size": 37292,
       "sha256": "2f49ae598a8375e637fb84abaeca566ebb6cac3c73590fb3399a707c35d67943"
@@ -389,6 +394,11 @@
       "file": "taxestimator.v36.html",
       "size": 40717,
       "sha256": "5b3ed77025371e637f92440516f7c73bfe2830deba224862eb4af7be7dbd057f"
+    },
+    {
+      "file": "taxestimator.v37.html",
+      "size": 42498,
+      "sha256": "d7f1d4cd79dfce01e9c25e230c564be4d17c2464895f7a5d0adf78cc8077f384"
     },
     {
       "file": "video-transcriber.v106.html",
