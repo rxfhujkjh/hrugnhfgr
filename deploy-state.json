@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:37:06-06:00",
+  "generatedAt": "2026-12-06T04:07:06-06:00",
   "serverVersion": "v117",
   "deployed": [
     {
@@ -19,6 +19,15 @@
       "sha256": "a8b05bcdaec46ed12251b624a7b77354ece568ce27f9c0e08acd439cd337a210",
       "matchedBackup": null,
       "version": null
+    },
+    {
+      "file": "data.html",
+      "name": "data",
+      "size": 10780,
+      "mtime": "2026-12-06T01:49:24.502Z",
+      "sha256": "867375f1d6cf507772fb3df93d48fa70be49a0716b458d615d5f53e68b9cc7ad",
+      "matchedBackup": "data.v1.html",
+      "version": "v1"
     },
     {
       "file": "drift_history_mockup.html",
@@ -176,11 +185,11 @@
     {
       "file": "taxestimator.html",
       "name": "taxestimator",
-      "size": 36709,
-      "mtime": "2026-11-15T02:06:38.000Z",
-      "sha256": "a19393a63e56bf972286994aa568bd4d692d13971792b4a9589657269876d31a",
-      "matchedBackup": null,
-      "version": null
+      "size": 37292,
+      "mtime": "2026-12-06T00:29:11.598Z",
+      "sha256": "2f49ae598a8375e637fb84abaeca566ebb6cac3c73590fb3399a707c35d67943",
+      "matchedBackup": "taxestimator.v33.html",
+      "version": "v33"
     },
     {
       "file": "tools.html",
@@ -231,6 +240,11 @@
   "backupsDir": "/storage/emulated/0/Download/apps/backups",
   "backupsDirExists": true,
   "backups": [
+    {
+      "file": "data.v1.html",
+      "size": 10780,
+      "sha256": "867375f1d6cf507772fb3df93d48fa70be49a0716b458d615d5f53e68b9cc7ad"
+    },
     {
       "file": "index.v33.html",
       "size": 69748,
@@ -360,6 +374,11 @@
       "file": "smb-browser.v78.html",
       "size": 395718,
       "sha256": "e50f010ab7b3b8927398f39d006988b3c2bcdfc138e551f5d063ac0f5c1fe370"
+    },
+    {
+      "file": "taxestimator.v33.html",
+      "size": 37292,
+      "sha256": "2f49ae598a8375e637fb84abaeca566ebb6cac3c73590fb3399a707c35d67943"
     },
     {
       "file": "video-transcriber.v106.html",
