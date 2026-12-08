@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:33:27-06:00",
+  "generatedAt": "2026-12-07T18:37:10-06:00",
   "serverVersion": "v117",
   "deployed": [
     {
@@ -149,11 +149,11 @@
     {
       "file": "sk-calendar.html",
       "name": "sk-calendar",
-      "size": 31562,
-      "mtime": "2026-12-03T17:10:57.370Z",
-      "sha256": "05295b08ffcee7525560429d3cacd9dad9fe3a33c0c40b58df5b3e5a5a3e88ce",
-      "matchedBackup": "sk-calendar.v3.html",
-      "version": "v3"
+      "size": 49262,
+      "mtime": "2026-12-08T00:17:53.522Z",
+      "sha256": "807a83da7452c67b03700d367ec3ba75d52fb8f87a9ca4d625a6c918a5082609",
+      "matchedBackup": "sk-calendar.v4.html",
+      "version": "v4"
     },
     {
       "file": "sk-converter.html",
@@ -369,6 +369,11 @@
       "file": "sk-calendar.v3.html",
       "size": 31562,
       "sha256": "05295b08ffcee7525560429d3cacd9dad9fe3a33c0c40b58df5b3e5a5a3e88ce"
+    },
+    {
+      "file": "sk-calendar.v4.html",
+      "size": 49262,
+      "sha256": "807a83da7452c67b03700d367ec3ba75d52fb8f87a9ca4d625a6c918a5082609"
     },
     {
       "file": "smb-browser.v78.html",
